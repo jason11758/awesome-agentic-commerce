@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-18**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-19**.
 
 ## Contents
 
@@ -282,7 +282,10 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-19** · [Shopware’s new MCP sync tool lets an AI assistant change hundreds of records and show a dry run first](https://github.com/shopware/shopware/pull/22037) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-sync-tool-bulk-changes-dry-run/)
+- **2026-12-18** · [Stripe referral fees: AI shopping agents can bill merchants up to 50% per sale](https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees) · [Analysis](https://www.agentic-commerce.sh/en/news/stripe-shared-payment-tokens-agent-referral-fees/)
 - **2026-12-18** · [Shopware Agentic Commerce 1.6.0: product feeds now rebuild every day](https://github.com/shopware/agentic-commerce/releases/tag/1.6.0) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-1-6-0-daily-product-feeds/)
+- **2026-12-17** · [Kakao Kanana Business Connect: KakaoTalk agents order and pay through UCP](https://business.kakao.com/kananabusinessconnect) · [Analysis](https://www.agentic-commerce.sh/en/news/kakao-kanana-business-connect-ucp-kakaotalk-checkout/)
 - **2026-12-17** · [Shopware and A2CN put two AI agents at the negotiating table](https://a2cn.io/case-studies/shopware) · [Analysis](https://www.agentic-commerce.sh/en/news/a2cn-shopware-ai-agents-negotiate/)
 - **2026-12-17** · [UCP pins shopping links to a release and makes room for WebMCP](https://github.com/Universal-Commerce-Protocol/ucp/pull/793) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-shopping-permalink-version-webmcp/)
 - **2026-12-16** · [OpenAI says top sites block ChatGPT agents half as often. Here’s how a shop lets the agent in](https://developers.openai.com/commerce/agent-access) · [Analysis](https://www.agentic-commerce.sh/en/news/openai-chatgpt-agent-access-bot-blocking-allowlist/)
@@ -291,6 +294,7 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-12-16** · [Phia: visits from Claude and Gemini show up almost entirely as “direct” in web analytics](https://www.prnewswire.com/news-releases/phia-launches-phia-intelligence-debuting-with-a-report-on-how-ai-assistants-drove-holiday-shopping-302968612.html) · [Analysis](https://www.agentic-commerce.sh/en/news/phia-dark-ai-shopping-traffic-claude-gemini/)
 - **2026-12-16** · [Naver launches Bird, an AI agent that shops and books across its Korean services](https://www.navercorp.com/media/pressReleasesDetail?seq=10035002) · [Analysis](https://www.agentic-commerce.sh/en/news/naver-bird-ai-agent-shopping-korea/)
 - **2026-12-16** · [Sign in with Claude: users can now create accounts straight from the chat](https://claude.com/resources/articles/connect-plugins-with-claude-account) · [Analysis](https://www.agentic-commerce.sh/en/news/sign-in-with-claude-plugins-merchants/)
+- **2026-12-15** · [Drei and LAMIE insure AI shopping agent mistakes in Austria](https://www.drei.at/media/common/info/online-shopping-schutz/ipid-drei-online-shopping-schutz-pro.pdf) · [Analysis](https://www.agentic-commerce.sh/en/news/drei-lamie-ai-shopping-agent-insurance-austria/)
 - **2026-12-15** · [Meta Muse launches in India with 17 services, and Razorpay plans to plug in 5,000+ brands at once](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) · [Analysis](https://www.agentic-commerce.sh/en/news/meta-muse-india-launch-shop-by-razorpay/)
 - **2026-12-15** · [Google Cloud shows Gemini shopping agents on 12 retailer sites, from Macy’s to Allegro](https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html) · [Analysis](https://www.agentic-commerce.sh/en/news/google-cloud-gemini-shopping-agent-retailers/)
 - **2026-12-14** · [John Lewis puts its own gift adviser inside ChatGPT. The ad turns into a conversation](https://www.johnlewispartnership.co.uk/media-centre/latest-news/2026/23991) · [Analysis](https://www.agentic-commerce.sh/en/news/john-lewis-chatgpt-sponsored-agent-gift-adviser/)
@@ -375,7 +379,6 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-11-05** · [When the shopping agent buys anyway: What Visa’s test shows](https://visa.gcs-web.com/news-releases/news-release-details/visa-releases-first-its-kind-industry-benchmark-ai-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/visa-benchmark/)
 - **2026-11-04** · [Amazon Shop Direct opens a new route for independent merchants](https://www.aboutamazon.com/news/retail/amazon-shop-direct-merchant-workspace) · [Analysis](https://www.agentic-commerce.sh/en/news/amazon-shop-direct/)
 - **2026-11-04** · [Google brings UCP checkout to Canada](https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada/) · [Analysis](https://www.agentic-commerce.sh/en/news/google-ucp-canada/)
-- **2026-11-03** · [Zalando Extended: Zalando’s agent will shop at Westwing from 2027](https://www.webdisclosure.com/press-release/zalando-se-etr-de000zal-zalando-grows-profitably-in-q3-driven-by-very-strong-b2b-expansion-and-continues-innovating-through-ai-with-zalando-extended-huj09XBfJfh) · [Analysis](https://www.agentic-commerce.sh/en/news/zalando-extended-westwing-agent/)
 
 ## Books and long reads
 
