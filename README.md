@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-19**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-21**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-21**.
 
 ## Contents
 
@@ -282,7 +282,10 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-21** · [Shopware Agentic Commerce now serves UCP for headless sales channels without a domain](https://github.com/shopware/agentic-commerce/pull/477) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-headless-sales-channel-without-domain/)
+- **2026-12-20** · [Meta’s WhatsApp block on rival AI agents: the UK orders access, Israel wins an injunction](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) · [Analysis](https://www.agentic-commerce.sh/en/news/meta-whatsapp-ai-agent-block-cma-israel-instinct/)
 - **2026-12-19** · [Shopware’s new MCP sync tool lets an AI assistant change hundreds of records and show a dry run first](https://github.com/shopware/shopware/pull/22037) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-sync-tool-bulk-changes-dry-run/)
+- **2026-12-18** · [Fender told AI shopping agents, in the customer's voice, to buy only from Fender](https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/) · [Analysis](https://www.agentic-commerce.sh/en/news/fender-agents-md-ai-shopping-agent-instructions/)
 - **2026-12-18** · [Stripe referral fees: AI shopping agents can bill merchants up to 50% per sale](https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees) · [Analysis](https://www.agentic-commerce.sh/en/news/stripe-shared-payment-tokens-agent-referral-fees/)
 - **2026-12-18** · [Shopware Agentic Commerce 1.6.0: product feeds now rebuild every day](https://github.com/shopware/agentic-commerce/releases/tag/1.6.0) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-1-6-0-daily-product-feeds/)
 - **2026-12-17** · [Kakao Kanana Business Connect: KakaoTalk agents order and pay through UCP](https://business.kakao.com/kananabusinessconnect) · [Analysis](https://www.agentic-commerce.sh/en/news/kakao-kanana-business-connect-ucp-kakaotalk-checkout/)
@@ -376,9 +379,6 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-11-10** · [ChatGPT Business Hub: Business Agents expand beyond the US](https://openai.com/index/introducing-businesses-chatgpt/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-business-agents-outside-us/)
 - **2026-11-09** · [What AI says about a brand: Gartner examines how marketing teams respond](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) · [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ai-brand-information/)
 - **2026-11-06** · [Shopping by message: Alexa for Shopping moves into the chat](https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop) · [Analysis](https://www.agentic-commerce.sh/en/news/alexa-text/)
-- **2026-11-05** · [When the shopping agent buys anyway: What Visa’s test shows](https://visa.gcs-web.com/news-releases/news-release-details/visa-releases-first-its-kind-industry-benchmark-ai-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/visa-benchmark/)
-- **2026-11-04** · [Amazon Shop Direct opens a new route for independent merchants](https://www.aboutamazon.com/news/retail/amazon-shop-direct-merchant-workspace) · [Analysis](https://www.agentic-commerce.sh/en/news/amazon-shop-direct/)
-- **2026-11-04** · [Google brings UCP checkout to Canada](https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada/) · [Analysis](https://www.agentic-commerce.sh/en/news/google-ucp-canada/)
 
 ## Books and long reads
 
