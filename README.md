@@ -257,6 +257,7 @@ Studies and measurements with a public source. More figures with dates in [agent
 - [DHL eCommerce · AI price comparison survey](https://group.dhl.com/en/media-relations/press-releases/2026/nearly-nine-in-ten-shoppers-use-or-plan-to-use-ai-to-find-the-best-price.html) - Nearly nine in ten shoppers use or plan to use AI to find the best price. [Analysis](https://www.agentic-commerce.sh/en/news/black-friday-2026-ai-price-comparison/)
 - [Gartner · CMOs and brand information in AI](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) - How marketing teams monitor what AI says about their brand. [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ai-brand-information/)
 - [Finray · AgentRadar](https://finray.tech/agent-radar/) - Map of payment and finance MCP servers by category, with dated weekly npm and PyPI downloads and public source data.
+- [ProtocolCart · 500-Store AI Shopping Readiness Benchmark](https://protocolcart.com/benchmarks) - Free CC-BY-4.0 dataset auditing 500 ecommerce storefronts for UCP, OpenAI/Stripe ACP, robots.txt, and structured product data readiness.
 
 ## Tools for merchants
 
@@ -266,6 +267,7 @@ Vendor-neutral checks a merchant can run before talking to providers.
 - [UCP conformance tests](https://github.com/Universal-Commerce-Protocol/conformance) - Check a UCP endpoint against the specification.
 - [Purchase acceptance test](https://www.agentic-commerce.sh/en/guides/testing-agent-purchases/) - Test scenarios for agent purchases, from approval to order.
 - [Tallygator · robots.txt checker for AI shopping agents](https://tallygator.com/tools/robots-txt-checker) - Shows which shopping agents and AI training crawlers a store's robots.txt lets in.
+- [ProtocolCart](https://protocolcart.com) - Dual-protocol UCP and OpenAI/Stripe ACP AI shopping checkout bridge and storefront readiness checker, with an open-source WooCommerce plugin on [WordPress.org](https://wordpress.org/plugins/protocolcart-ai-shopping/).
 
 ## Standards bodies and communities
 
